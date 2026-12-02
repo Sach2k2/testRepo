@@ -162,7 +162,7 @@ pipeline {
                     subject: "${currentBuild.currentResult}: Playwright Automation - Build #${env.BUILD_NUMBER}",
                     body: emailBody,
                     mimeType: 'text/html',
-                    to: 'sa@gmail.com',
+                    to: 'sach2k2@gmail.com',
                     attachmentsPattern: attachments.join(',')
                 )
             }
