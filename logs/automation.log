@@ -1,0 +1,525 @@
+[2026-11-02T22:49:31.088] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-02T22:49:31.423] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-02T22:49:33.237] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-02T22:49:33.317] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-02T22:49:39.179] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-02T22:49:39.252] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-02T22:49:39.474] [INFO] PlaywrightFramework - Checkbox checked successfully
+[2026-11-02T22:49:39.527] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-02T22:52:36.016] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-02T22:52:36.377] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-02T22:52:36.378] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-02T22:52:36.545] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-02T22:52:36.545] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-02T22:52:38.471] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-02T22:52:38.473] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-02T22:52:38.633] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-02T22:52:43.423] [DEBUG] PlaywrightFramework - Filling element: getByTestId('pan-input')
+[2026-11-02T22:52:43.560] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-02T22:52:43.562] [DEBUG] PlaywrightFramework - Filling element: getByPlaceholder('DD/MM/YYYY')
+[2026-11-02T22:52:43.611] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-02T22:52:43.613] [DEBUG] PlaywrightFramework - Checking checkbox: getByTestId('comm-pref-whatsapp')
+[2026-11-02T22:52:43.789] [INFO] PlaywrightFramework - Checkbox checked successfully
+[2026-11-02T22:52:43.791] [DEBUG] PlaywrightFramework - Filling element: locator('#whatsapp-contact-input')
+[2026-11-02T22:52:43.861] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-07T11:29:52.753] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-07T11:29:54.019] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-07T11:29:54.023] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-07T11:29:54.466] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-07T11:29:54.467] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-07T11:29:56.428] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-07T11:29:56.429] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-07T11:29:56.792] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-07T11:30:14.596] [DEBUG] PlaywrightFramework - Filling element: getByTestId('pan-input')
+[2026-11-07T11:30:15.565] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-07T11:30:15.566] [DEBUG] PlaywrightFramework - Filling element: getByPlaceholder('DD/MM/YYYY')
+[2026-11-07T11:30:15.715] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-07T11:30:15.717] [DEBUG] PlaywrightFramework - Checking checkbox: getByTestId('comm-pref-whatsapp')
+[2026-11-07T11:30:16.634] [INFO] PlaywrightFramework - Checkbox checked successfully
+[2026-11-07T11:30:16.654] [DEBUG] PlaywrightFramework - Filling element: locator('#whatsapp-contact-input')
+[2026-11-07T11:30:16.996] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-07T11:30:17.269] [INFO] PlaywrightFramework - Execution logs attached to Allure
+[2026-11-07T11:33:14.635] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-07T11:33:15.973] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-07T11:33:15.974] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-07T11:33:16.342] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-07T11:33:16.350] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-07T11:33:18.729] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-07T11:33:18.731] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-07T11:33:18.949] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-07T11:48:01.114] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-07T11:48:03.049] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-07T11:48:03.172] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-07T11:48:03.541] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-07T11:48:03.543] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-07T11:48:05.543] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-07T11:48:05.545] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-07T11:48:05.955] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-07T11:55:18.255] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-07T11:55:20.502] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-07T11:55:20.504] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-07T11:55:20.784] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-07T11:55:20.786] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-07T11:55:22.699] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-07T11:55:22.700] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-07T11:55:23.156] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-07T11:55:44.333] [DEBUG] PlaywrightFramework - Filling element: getByTestId('pan-input')
+[2026-11-07T11:55:46.160] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-07T11:55:46.169] [DEBUG] PlaywrightFramework - Filling element: getByPlaceholder('DD/MM/YYYY')
+[2026-11-07T11:55:46.656] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-07T11:55:46.661] [DEBUG] PlaywrightFramework - Checking checkbox: getByTestId('comm-pref-whatsapp')
+[2026-11-07T11:55:47.878] [INFO] PlaywrightFramework - Checkbox checked successfully
+[2026-11-07T11:55:47.891] [DEBUG] PlaywrightFramework - Filling element: locator('#whatsapp-contact-input')
+[2026-11-07T11:55:49.085] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-07T11:55:50.609] [INFO] PlaywrightFramework - Execution logs attached to Allure
+[2026-11-10T00:13:41.223] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T00:13:43.260] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T00:13:43.261] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T00:13:43.681] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T00:13:43.685] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T00:13:46.217] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T00:13:46.224] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T00:13:46.659] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T00:16:08.713] [INFO] PlaywrightFramework - STEP 1: Send OTP
+[2026-11-10T00:16:08.716] [INFO] PlaywrightFramework - Sending OTP request
+[2026-11-10T00:16:10.677] [INFO] PlaywrightFramework - Send OTP status: 200
+[2026-11-10T00:16:10.695] [INFO] PlaywrightFramework - OTP send request completed
+[2026-11-10T00:16:10.696] [INFO] PlaywrightFramework - STEP 2: Verify OTP
+[2026-11-10T00:16:10.696] [INFO] PlaywrightFramework - Verifying OTP
+[2026-11-10T00:16:11.797] [INFO] PlaywrightFramework - Verify OTP status: 200
+[2026-11-10T00:16:11.804] [INFO] PlaywrightFramework - OTP verification completed
+[2026-11-10T00:16:11.805] [INFO] PlaywrightFramework - STEP 3: Check Eligibility
+[2026-11-10T00:16:11.806] [INFO] PlaywrightFramework - Submitting eligibility request
+[2026-11-10T00:16:13.065] [INFO] PlaywrightFramework - Eligibility API status: 200
+[2026-11-10T00:16:13.074] [INFO] PlaywrightFramework - Eligibility check completed
+[2026-11-10T00:22:22.472] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T00:22:23.826] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T00:22:23.829] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T00:22:24.341] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T00:22:24.342] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T00:22:26.354] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T00:22:26.354] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T00:22:26.711] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T00:22:42.113] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T00:22:43.093] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T00:22:43.094] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T00:22:43.523] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T00:22:43.526] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T00:22:45.402] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T00:22:45.403] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T00:22:45.616] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T00:23:01.522] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T00:23:02.538] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T00:23:02.539] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T00:23:02.983] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T00:23:02.984] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T00:23:04.871] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T00:23:04.872] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T00:23:05.174] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T00:25:28.379] [DEBUG] PlaywrightFramework - Filling element: getByTestId('pan-input')
+[2026-11-10T00:25:29.245] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T00:25:29.246] [DEBUG] PlaywrightFramework - Filling element: getByPlaceholder('DD/MM/YYYY')
+[2026-11-10T00:25:29.394] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T00:25:29.395] [DEBUG] PlaywrightFramework - Checking checkbox: getByTestId('comm-pref-whatsapp')
+[2026-11-10T00:25:29.895] [INFO] PlaywrightFramework - Checkbox checked successfully
+[2026-11-10T00:25:29.928] [DEBUG] PlaywrightFramework - Filling element: locator('#whatsapp-contact-input')
+[2026-11-10T00:25:30.053] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T00:25:30.291] [INFO] PlaywrightFramework - Execution logs attached to Allure
+[2026-11-10T00:25:34.617] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T00:25:35.945] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T00:25:35.957] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T00:25:36.540] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T00:25:36.541] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T00:25:38.629] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T00:25:38.630] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T00:25:38.891] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T00:26:02.179] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T00:26:03.186] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T00:26:03.187] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T00:26:03.432] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T00:26:03.432] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T00:26:05.507] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T00:26:05.508] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T00:26:06.091] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T00:26:18.882] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T00:26:19.782] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T00:26:19.795] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T00:26:20.105] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T00:26:20.106] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T00:26:21.972] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T00:26:21.973] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T00:26:22.183] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:25:47.518] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T17:25:48.710] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:25:48.712] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T17:25:49.060] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:25:49.061] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T17:25:50.932] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:25:50.933] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T17:25:51.235] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:27:50.647] [INFO] PlaywrightFramework - STEP 1: Send OTP
+[2026-11-10T17:27:50.648] [INFO] PlaywrightFramework - Sending OTP request
+[2026-11-10T17:27:52.522] [INFO] PlaywrightFramework - Send OTP status: 200
+[2026-11-10T17:27:52.531] [INFO] PlaywrightFramework - OTP send request completed
+[2026-11-10T17:27:52.531] [INFO] PlaywrightFramework - STEP 2: Verify OTP
+[2026-11-10T17:27:52.532] [INFO] PlaywrightFramework - Verifying OTP
+[2026-11-10T17:27:53.622] [INFO] PlaywrightFramework - Verify OTP status: 200
+[2026-11-10T17:27:53.625] [INFO] PlaywrightFramework - OTP verification completed
+[2026-11-10T17:27:53.625] [INFO] PlaywrightFramework - STEP 3: Check Eligibility
+[2026-11-10T17:27:53.626] [INFO] PlaywrightFramework - Submitting eligibility request
+[2026-11-10T17:27:54.895] [INFO] PlaywrightFramework - Eligibility API status: 200
+[2026-11-10T17:27:54.898] [INFO] PlaywrightFramework - Eligibility check completed
+[2026-11-10T17:32:16.956] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T17:32:17.580] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:32:17.581] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T17:32:17.775] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:32:17.775] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T17:32:19.666] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:32:19.667] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T17:32:19.801] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:32:30.478] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T17:32:31.077] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:32:31.078] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T17:32:31.257] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:32:31.257] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T17:32:33.122] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:32:33.122] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T17:32:33.203] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:32:44.139] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T17:32:44.637] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:32:44.640] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T17:32:44.925] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:32:44.926] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T17:32:46.834] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:32:46.835] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T17:32:46.973] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:34:43.436] [DEBUG] PlaywrightFramework - Filling element: getByTestId('pan-input')
+[2026-11-10T17:34:43.669] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:34:43.670] [DEBUG] PlaywrightFramework - Filling element: getByPlaceholder('DD/MM/YYYY')
+[2026-11-10T17:34:43.727] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:34:43.728] [DEBUG] PlaywrightFramework - Checking checkbox: getByTestId('comm-pref-whatsapp')
+[2026-11-10T17:34:44.129] [INFO] PlaywrightFramework - Checkbox checked successfully
+[2026-11-10T17:34:44.133] [DEBUG] PlaywrightFramework - Filling element: locator('#whatsapp-contact-input')
+[2026-11-10T17:34:44.204] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:34:44.311] [INFO] PlaywrightFramework - Execution logs attached to Allure
+[2026-11-10T17:34:46.552] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T17:34:47.055] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:34:47.055] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T17:34:47.411] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:34:47.412] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T17:34:49.353] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:34:49.353] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T17:34:49.490] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:35:00.265] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T17:35:00.923] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:35:00.925] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T17:35:01.081] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:35:01.082] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T17:35:03.022] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:35:03.022] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T17:35:03.199] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:35:14.392] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T17:35:14.932] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:35:14.932] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T17:35:15.210] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:35:15.210] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T17:35:17.082] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:35:17.082] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T17:35:17.322] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:40:37.204] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T17:40:38.054] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:40:38.055] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T17:40:38.359] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:40:38.360] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T17:40:40.235] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:40:40.236] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T17:40:40.417] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:41:21.581] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T17:41:22.333] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:41:22.334] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T17:41:22.632] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:41:22.633] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T17:41:24.227] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:41:24.229] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T17:41:24.489] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:43:31.048] [INFO] PlaywrightFramework - STEP 1: Send OTP
+[2026-11-10T17:43:31.049] [INFO] PlaywrightFramework - Sending OTP request
+[2026-11-10T17:43:32.778] [INFO] PlaywrightFramework - Send OTP status: 200
+[2026-11-10T17:43:32.781] [INFO] PlaywrightFramework - OTP send request completed
+[2026-11-10T17:43:32.781] [INFO] PlaywrightFramework - STEP 2: Verify OTP
+[2026-11-10T17:43:32.782] [INFO] PlaywrightFramework - Verifying OTP
+[2026-11-10T17:43:33.879] [INFO] PlaywrightFramework - Verify OTP status: 200
+[2026-11-10T17:43:33.882] [INFO] PlaywrightFramework - OTP verification completed
+[2026-11-10T17:43:33.883] [INFO] PlaywrightFramework - STEP 3: Check Eligibility
+[2026-11-10T17:43:33.883] [INFO] PlaywrightFramework - Submitting eligibility request
+[2026-11-10T17:43:35.146] [INFO] PlaywrightFramework - Eligibility API status: 200
+[2026-11-10T17:43:35.149] [INFO] PlaywrightFramework - Eligibility check completed
+[2026-11-10T17:48:05.076] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T17:48:06.536] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:48:06.542] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T17:48:06.864] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:48:06.865] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T17:48:08.818] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:48:08.819] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T17:48:09.141] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:48:24.132] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T17:48:24.801] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:48:24.802] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T17:48:25.102] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:48:25.103] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T17:48:26.994] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:48:26.995] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T17:48:27.135] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:48:39.645] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T17:48:40.414] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:48:40.415] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T17:48:40.728] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:48:40.728] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T17:48:42.646] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:48:42.647] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T17:48:43.236] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:50:42.027] [DEBUG] PlaywrightFramework - Filling element: getByTestId('pan-input')
+[2026-11-10T17:50:42.208] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:50:42.209] [DEBUG] PlaywrightFramework - Filling element: getByPlaceholder('DD/MM/YYYY')
+[2026-11-10T17:50:42.251] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:50:42.253] [DEBUG] PlaywrightFramework - Checking checkbox: getByTestId('comm-pref-whatsapp')
+[2026-11-10T17:50:42.582] [INFO] PlaywrightFramework - Checkbox checked successfully
+[2026-11-10T17:50:42.585] [DEBUG] PlaywrightFramework - Filling element: locator('#whatsapp-contact-input')
+[2026-11-10T17:50:42.638] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:50:42.715] [INFO] PlaywrightFramework - Execution logs attached to Allure
+[2026-11-10T17:50:44.987] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T17:50:45.466] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:50:45.466] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T17:50:45.801] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:50:45.801] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T17:50:47.656] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:50:47.656] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T17:50:47.795] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:51:01.727] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T17:51:02.343] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:51:02.344] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T17:51:02.636] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:51:02.636] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T17:51:04.518] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:51:04.519] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T17:51:04.663] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:51:13.694] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T17:51:14.234] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:51:14.234] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T17:51:14.500] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T17:51:14.500] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T17:51:16.358] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T17:51:16.358] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T17:51:16.441] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T18:13:03.654] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-10T18:13:04.668] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T18:13:04.669] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-10T18:13:04.857] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-10T18:13:04.858] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-10T18:13:06.828] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-10T18:13:06.829] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-10T18:13:07.017] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-11T11:23:11.278] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-11T11:23:12.486] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-11T11:23:12.488] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-11T11:23:12.720] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-11T11:23:12.720] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-11T11:23:14.696] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-11T11:23:14.696] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-11T11:23:14.862] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-11T11:25:04.337] [INFO] PlaywrightFramework - STEP 1: Send OTP
+[2026-11-11T11:25:04.338] [INFO] PlaywrightFramework - Sending OTP request
+[2026-11-11T11:25:06.028] [INFO] PlaywrightFramework - Send OTP status: 200
+[2026-11-11T11:25:06.030] [INFO] PlaywrightFramework - OTP send request completed
+[2026-11-11T11:25:06.030] [INFO] PlaywrightFramework - STEP 2: Verify OTP
+[2026-11-11T11:25:06.031] [INFO] PlaywrightFramework - Verifying OTP
+[2026-11-11T11:25:07.296] [INFO] PlaywrightFramework - Verify OTP status: 200
+[2026-11-11T11:25:07.299] [INFO] PlaywrightFramework - OTP verification completed
+[2026-11-11T11:25:07.300] [INFO] PlaywrightFramework - STEP 3: Check Eligibility
+[2026-11-11T11:25:07.300] [INFO] PlaywrightFramework - Submitting eligibility request
+[2026-11-11T11:25:08.563] [INFO] PlaywrightFramework - Eligibility API status: 200
+[2026-11-11T11:25:08.570] [INFO] PlaywrightFramework - Eligibility check completed
+[2026-11-11T11:29:17.926] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-11T11:29:18.386] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-11T11:29:18.387] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-11T11:29:18.617] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-11T11:29:18.617] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-11T11:29:20.430] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-11T11:29:20.430] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-11T11:29:20.512] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-11T11:29:29.433] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-11T11:29:29.687] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-11T11:29:29.688] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-11T11:29:30.079] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-11T11:29:30.080] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-11T11:29:31.889] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-11T11:29:31.889] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-11T11:29:31.985] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-11T11:29:40.805] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-11T11:29:41.270] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-11T11:29:41.271] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-11T11:29:41.521] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-11T11:29:41.521] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-11T11:29:43.355] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-11T11:29:43.356] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-11T11:29:43.426] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-11T11:31:34.963] [DEBUG] PlaywrightFramework - Filling element: getByTestId('pan-input')
+[2026-11-11T11:31:35.146] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-11T11:31:35.147] [DEBUG] PlaywrightFramework - Filling element: getByPlaceholder('DD/MM/YYYY')
+[2026-11-11T11:31:35.180] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-11T11:31:35.181] [DEBUG] PlaywrightFramework - Checking checkbox: getByTestId('comm-pref-whatsapp')
+[2026-11-11T11:31:35.508] [INFO] PlaywrightFramework - Checkbox checked successfully
+[2026-11-11T11:31:35.510] [DEBUG] PlaywrightFramework - Filling element: locator('#whatsapp-contact-input')
+[2026-11-11T11:31:35.551] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-11T11:31:35.740] [INFO] PlaywrightFramework - Execution logs attached to Allure
+[2026-11-11T11:31:37.455] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-11T11:31:37.750] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-11T11:31:37.751] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-11T11:31:38.024] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-11T11:31:38.024] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-11T11:31:39.906] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-11T11:31:39.906] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-11T11:31:40.014] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-11T11:31:48.165] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-11T11:31:48.631] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-11T11:31:48.632] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-11T11:31:48.828] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-11T11:31:48.829] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-11T11:31:50.993] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-11T11:31:51.033] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-11T11:31:51.209] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-11T11:32:01.368] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-11T11:32:01.690] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-11T11:32:01.690] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-11T11:32:01.932] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-11T11:32:01.932] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-11T11:32:03.764] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-11T11:32:03.764] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-11T11:32:03.844] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-13T20:58:41.898] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-13T20:58:42.757] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-13T20:58:42.760] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-13T20:58:43.555] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-13T20:58:43.560] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-13T20:58:45.193] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-13T20:58:45.196] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-13T20:58:45.417] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-13T20:58:50.070] [INFO] PlaywrightFramework - Old API response data cleared
+[2026-11-13T20:58:50.152] [INFO] PlaywrightFramework - STEP 1: SEND OTP
+[2026-11-13T20:58:50.152] [INFO] PlaywrightFramework - Sending OTP request
+[2026-11-13T20:58:52.115] [INFO] PlaywrightFramework - Send OTP status: 200
+[2026-11-13T20:58:52.124] [INFO] PlaywrightFramework - OTP send request completed
+[2026-11-13T20:58:52.339] [INFO] PlaywrightFramework - STEP 2: VERIFY OTP
+[2026-11-13T20:58:52.340] [INFO] PlaywrightFramework - Verifying OTP
+[2026-11-13T20:58:53.612] [INFO] PlaywrightFramework - Verify OTP status: 200
+[2026-11-13T20:58:53.623] [INFO] PlaywrightFramework - OTP verification completed
+[2026-11-13T20:58:53.627] [INFO] PlaywrightFramework - Verify OTP response saved to JSON file
+[2026-11-13T20:58:53.818] [INFO] PlaywrightFramework - STEP 3: CHECK ELIGIBILITY
+[2026-11-13T20:58:53.822] [INFO] PlaywrightFramework - Access token retrieved from JSON file
+[2026-11-13T20:58:53.822] [INFO] PlaywrightFramework - Submitting eligibility request
+[2026-11-13T20:58:54.954] [INFO] PlaywrightFramework - Eligibility API status: 200
+[2026-11-13T20:58:54.974] [INFO] PlaywrightFramework - Eligibility check completed
+[2026-11-17T19:40:53.489] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-17T19:40:54.413] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-17T19:40:54.414] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-17T19:40:54.698] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-17T19:40:54.699] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-17T19:40:56.645] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-17T19:40:56.645] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-17T19:40:56.785] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-17T19:41:00.439] [INFO] PlaywrightFramework - Old API response data cleared
+[2026-11-17T19:41:00.683] [INFO] PlaywrightFramework - STEP 1: SEND OTP
+[2026-11-17T19:41:00.683] [INFO] PlaywrightFramework - Sending OTP request
+[2026-11-17T19:41:02.624] [INFO] PlaywrightFramework - Send OTP status: 200
+[2026-11-17T19:41:02.631] [INFO] PlaywrightFramework - OTP send request completed
+[2026-11-17T19:41:02.783] [INFO] PlaywrightFramework - STEP 2: VERIFY OTP
+[2026-11-17T19:41:02.784] [INFO] PlaywrightFramework - Verifying OTP
+[2026-11-17T19:41:03.886] [INFO] PlaywrightFramework - Verify OTP status: 200
+[2026-11-17T19:41:03.895] [INFO] PlaywrightFramework - OTP verification completed
+[2026-11-17T19:41:03.897] [INFO] PlaywrightFramework - Verify OTP response saved to JSON file
+[2026-11-17T19:41:03.999] [INFO] PlaywrightFramework - STEP 3: CHECK ELIGIBILITY
+[2026-11-17T19:41:04.002] [INFO] PlaywrightFramework - Access token retrieved from JSON file
+[2026-11-17T19:41:04.003] [INFO] PlaywrightFramework - Submitting eligibility request
+[2026-11-17T19:41:05.092] [INFO] PlaywrightFramework - Eligibility API status: 200
+[2026-11-17T19:41:05.097] [INFO] PlaywrightFramework - Eligibility check completed
+[2026-11-20T19:38:18.736] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-20T19:38:19.998] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-20T19:38:19.998] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-20T19:38:20.147] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-20T19:38:20.148] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-20T19:38:22.081] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-20T19:38:22.081] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-20T19:38:22.193] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-20T19:49:51.592] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-20T19:49:52.520] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-20T19:49:52.520] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-20T19:49:52.838] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-20T19:49:52.838] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-20T19:49:54.696] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-20T19:49:54.697] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-20T19:49:54.984] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-20T20:01:11.390] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-20T20:01:12.634] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-20T20:01:12.635] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-20T20:01:12.828] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-20T20:01:12.829] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-20T20:01:14.701] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-20T20:01:14.701] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-20T20:01:14.824] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-20T20:45:22.414] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-20T20:45:23.074] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-20T20:45:23.075] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-20T20:45:23.224] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-20T20:45:23.225] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-20T20:45:25.058] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-20T20:45:25.058] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-20T20:45:25.134] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-20T20:49:37.922] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-20T20:49:39.065] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-20T20:49:39.066] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-20T20:49:39.165] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-20T20:49:39.166] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-20T20:49:41.066] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-20T20:49:41.067] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-20T20:49:41.276] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-25T19:54:53.811] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-11-25T19:54:56.905] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-25T19:54:57.214] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-11-25T19:54:57.908] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-25T19:54:58.114] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-11-25T19:54:59.864] [INFO] PlaywrightFramework - Text entered successfully
+[2026-11-25T19:54:59.914] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-11-25T19:55:00.961] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-11-25T19:55:36.054] [INFO] PlaywrightFramework - Old API response data cleared
+[2026-11-25T19:55:36.717] [INFO] PlaywrightFramework - STEP 1: SEND OTP
+[2026-11-25T19:55:36.717] [INFO] PlaywrightFramework - Sending OTP request
+[2026-11-25T19:55:39.093] [INFO] PlaywrightFramework - Send OTP status: 200
+[2026-11-25T19:55:39.122] [INFO] PlaywrightFramework - OTP send request completed
+[2026-11-25T19:55:40.677] [INFO] PlaywrightFramework - STEP 2: VERIFY OTP
+[2026-11-25T19:55:40.678] [INFO] PlaywrightFramework - Verifying OTP
+[2026-11-25T19:55:42.189] [INFO] PlaywrightFramework - Verify OTP status: 200
+[2026-11-25T19:55:42.258] [INFO] PlaywrightFramework - OTP verification completed
+[2026-11-25T19:55:42.261] [INFO] PlaywrightFramework - Verify OTP response saved to JSON file
+[2026-11-25T19:55:43.485] [INFO] PlaywrightFramework - STEP 3: CHECK ELIGIBILITY
+[2026-11-25T19:55:43.638] [INFO] PlaywrightFramework - Access token retrieved from JSON file
+[2026-11-25T19:55:43.639] [INFO] PlaywrightFramework - Submitting eligibility request
+[2026-11-25T19:55:44.774] [INFO] PlaywrightFramework - Eligibility API status: 200
+[2026-11-25T19:55:44.797] [INFO] PlaywrightFramework - Eligibility check completed
+[2026-12-01T20:39:40.684] [DEBUG] PlaywrightFramework - Filling element: getByTestId('mobile-input')
+[2026-12-01T20:39:43.027] [INFO] PlaywrightFramework - Text entered successfully
+[2026-12-01T20:39:43.028] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('get-otp-btn')
+[2026-12-01T20:39:43.680] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-12-01T20:39:43.683] [DEBUG] PlaywrightFramework - Filling element: getByTestId('otp-input')
+[2026-12-01T20:39:45.596] [INFO] PlaywrightFramework - Text entered successfully
+[2026-12-01T20:39:45.599] [DEBUG] PlaywrightFramework - Clicking button: getByTestId('verify-otp-btn')
+[2026-12-01T20:39:46.103] [INFO] PlaywrightFramework - Button clicked successfully
+[2026-12-01T20:39:47.272] [INFO] PlaywrightFramework - Execution logs attached to Allure
+[2026-12-01T20:40:31.628] [DEBUG] PlaywrightFramework - Filling element: getByTestId('pan-input')
+[2026-12-01T20:40:34.781] [INFO] PlaywrightFramework - Text entered successfully
+[2026-12-01T20:40:34.784] [DEBUG] PlaywrightFramework - Filling element: getByPlaceholder('DD/MM/YYYY')
+[2026-12-01T20:40:35.580] [INFO] PlaywrightFramework - Text entered successfully
+[2026-12-01T20:40:35.701] [DEBUG] PlaywrightFramework - Checking checkbox: getByTestId('comm-pref-whatsapp')
+[2026-12-01T20:40:37.248] [INFO] PlaywrightFramework - Checkbox checked successfully
+[2026-12-01T20:40:37.323] [DEBUG] PlaywrightFramework - Filling element: locator('#whatsapp-contact-input')
+[2026-12-01T20:40:37.848] [INFO] PlaywrightFramework - Text entered successfully
+[2026-12-01T20:40:38.385] [INFO] PlaywrightFramework - Execution logs attached to Allure

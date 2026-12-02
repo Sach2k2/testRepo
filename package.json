@@ -1,0 +1,26 @@
+{
+  "name": "playwright-practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:api": "playwright test tests/api",
+    "test:api:dev": "ENV=dev playwright test tests/api"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.2.0",
+    "allure-commandline": "^2.46.1",
+    "allure-js-commons": "^3.14.0",
+    "allure-playwright": "^3.14.0"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.7",
+    "log4js": "^6.9.1",
+    "xlsx": "^0.18.5"
+  }
+}

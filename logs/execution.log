@@ -1,0 +1,32 @@
+[2026-11-02T16:25:36.389Z] [INFO] Entering text into field
+[2026-11-02T16:25:37.029Z] [INFO] Text entered successfully
+[2026-11-02T16:25:37.033Z] [INFO] Clicking button
+[2026-11-02T16:25:37.295Z] [INFO] Button clicked successfully
+[2026-11-02T16:25:37.296Z] [INFO] Entering text into field
+[2026-11-02T16:25:39.217Z] [INFO] Text entered successfully
+[2026-11-02T16:25:39.217Z] [INFO] Clicking button
+[2026-11-02T16:25:39.295Z] [INFO] Button clicked successfully
+[2026-11-02T16:25:45.216Z] [INFO] Entering text into field
+[2026-11-02T16:25:45.446Z] [INFO] Text entered successfully
+[2026-11-02T16:25:45.447Z] [INFO] Entering text into field
+[2026-11-02T16:25:45.492Z] [INFO] Text entered successfully
+[2026-11-02T16:25:45.493Z] [INFO] Checking checkbox
+[2026-11-02T16:25:45.702Z] [INFO] Checkbox checked successfully
+[2026-11-02T16:25:45.703Z] [INFO] Entering text into field
+[2026-11-02T16:25:45.754Z] [INFO] Text entered successfully
+[2026-11-02T16:30:09.706Z] [DEBUG] Filling element: getByTestId('mobile-input')
+[2026-11-02T16:30:10.211Z] [INFO] Text entered successfully
+[2026-11-02T16:30:10.226Z] [DEBUG] Clicking button: getByTestId('get-otp-btn')
+[2026-11-02T16:30:10.458Z] [INFO] Button clicked successfully
+[2026-11-02T16:30:10.459Z] [DEBUG] Filling element: getByTestId('otp-input')
+[2026-11-02T16:30:12.319Z] [INFO] Text entered successfully
+[2026-11-02T16:30:12.319Z] [DEBUG] Clicking button: getByTestId('verify-otp-btn')
+[2026-11-02T16:30:12.455Z] [INFO] Button clicked successfully
+[2026-11-02T16:30:18.646Z] [DEBUG] Filling element: getByTestId('pan-input')
+[2026-11-02T16:30:18.771Z] [INFO] Text entered successfully
+[2026-11-02T16:30:18.772Z] [DEBUG] Filling element: getByPlaceholder('DD/MM/YYYY')
+[2026-11-02T16:30:18.914Z] [INFO] Text entered successfully
+[2026-11-02T16:30:18.916Z] [DEBUG] Checking checkbox: getByTestId('comm-pref-whatsapp')
+[2026-11-02T16:30:19.171Z] [INFO] Checkbox checked successfully
+[2026-11-02T16:30:19.175Z] [DEBUG] Filling element: locator('#whatsapp-contact-input')
+[2026-11-02T16:30:19.278Z] [INFO] Text entered successfully
