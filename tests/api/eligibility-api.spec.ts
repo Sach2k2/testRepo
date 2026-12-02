@@ -5,9 +5,9 @@ import {
     request as playwrightRequest
 } from '@playwright/test';
 
-import { FinFlowsApi } from '../../../Playwright-Practice/pages/api/clients/FinFlowsApi';
+import { FinFlowsApi } from '@pages/api/clients/FinFlowsApi';
 
-import { Logger } from '../../utils/Logger';
+import { Logger } from '@utils/Logger';
 
 test.describe('FinFlows Sequential API Automation', () => {
 
