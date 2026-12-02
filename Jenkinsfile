@@ -6,9 +6,9 @@ pipeline {
     }
 
     triggers {
-    
+        // Enables automatic triggering when GitHub sends a push webhook
         // githubPush()
-        pollSCM('* * * * *')
+        pollSCM('H/5 * * * *') // Polls the SCM every 5 minutes for changes
     }
 
     parameters {
@@ -77,41 +77,25 @@ pipeline {
             }
         }
 
-        // stage('Execute Playwright Tests') {
-        //     steps {
-        //         sh '''
-        //             echo "================================"
-        //             echo "Starting Playwright Execution"
-        //             echo "Environment : $TEST_ENV"
-        //             echo "Test Tag    : $TEST_TAG"
-        //             echo "================================"
-
-        //             export ENV="$TEST_ENV"
-
-        //             if [ "$TEST_TAG" = "all" ]; then
-        //                 npx playwright test
-        //             else
-        //                 npx playwright test --grep "$TEST_TAG"
-        //             fi
-        //         '''
-        //     }
-        // }
         stage('Execute Playwright Tests') {
             steps {
-                // Injects the matching Secret File as .env.<TEST_ENV> and deletes it after the block
-                withCredentials([file(credentialsId: "env-${params.TEST_ENV}", variable: 'ENV_FILE')]) {
-                    sh '''
-                        cp "$ENV_FILE" ".env.$TEST_ENV"
-                        export ENV="$TEST_ENV"
+                sh '''
+                    echo "================================"
+                    echo "Starting Playwright Execution"
+                    echo "Environment : $TEST_ENV"
+                    echo "Test Tag    : $TEST_TAG"
+                    echo "================================"
 
-                        if [ "$TEST_TAG" = "all" ]; then
-                            npx playwright test
-                        else
-                            npx playwright test --grep "$TEST_TAG"
-                        fi
-                    '''
-                }
+                    export ENV="$TEST_ENV"
+
+                    if [ "$TEST_TAG" = "all" ]; then
+                        npx playwright test
+                    else
+                        npx playwright test --grep "$TEST_TAG"
+                    fi
+                '''
             }
+        }
     }
 
     post {
