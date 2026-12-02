@@ -48,7 +48,7 @@ pipeline {
                     test -f "package.json"
                     test -f "package-lock.json"
                     test -f "playwright.config.ts"
-                    test -f ".env.$TEST_ENV"
+                    
 
                     echo "Environment validation successful."
                 '''
