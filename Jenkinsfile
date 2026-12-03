@@ -79,6 +79,7 @@ pipeline {
 
         stage('Execute Playwright Tests') {
             steps {
+                withCredentials([file(credentialsId: "env-${params.TEST_ENV}", variable: 'ENV_FILE')]) {
                 sh '''
                     echo "================================"
                     echo "Starting Playwright Execution"
@@ -94,6 +95,7 @@ pipeline {
                         npx playwright test --grep "$TEST_TAG"
                     fi
                 '''
+                }
             }
         }
     }
@@ -101,6 +103,7 @@ pipeline {
     post {
         always {
             script {
+                sh 'rm -f .env.dev .env.qa .env.uat'
                 if (fileExists('allure-results')) {
                     sh 'npx allure generate allure-results --clean -o allure-report'
                 }
