@@ -79,8 +79,7 @@ pipeline {
 
         stage('Execute Playwright Tests') {
             steps {
-                def targetEnv = params.TEST_ENV ?: 'dev'
-                    withCredentials([file(credentialsId: "env-${targetEnv}", variable: 'ENV_FILE')]) {
+                withCredentials([file(credentialsId: "env-${params.TEST_ENV}", variable: 'ENV_FILE')]) {
                 sh '''
                     echo "================================"
                     echo "Starting Playwright Execution"
