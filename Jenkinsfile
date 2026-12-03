@@ -87,6 +87,7 @@ pipeline {
                     echo "Test Tag    : $TEST_TAG"
                     echo "================================"
 
+                    cp "$ENV_FILE" ".env.$TEST_ENV"
                     export ENV="$TEST_ENV"
 
                     if [ "$TEST_TAG" = "all" ]; then
