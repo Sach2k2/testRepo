@@ -5,7 +5,7 @@ import path from 'path';
 
 const environment = (process.env.ENV || process.env.ENVIRONMENT || 'dev').toLowerCase();
 dotenv.config({ path: path.resolve(process.cwd(), `.env.${environment}`) });
-const baseURL = process.env.BASE_URL;
+const baseURL = process.env.BASE_URL || "https://finflowloans.ai.studio/"";
 
 // Authentication state file
 const authFile = path.resolve(

@@ -4,7 +4,7 @@
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
     "types": ["node"],
-    "baseUrl": ".",
+    "baseURL": ".",
     "paths": {
       "@pages/*": ["pages/*"],
       "@utils/*": ["utils/*"]
